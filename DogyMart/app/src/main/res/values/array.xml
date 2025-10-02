@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="Food">
+        <item>All Food</item>
+        <item>Dry Food</item>
+        <item>Wet Food</item>
+        <item>Fresh Food</item>
+        <item>Toppers</item>
+        <item>Veterinary Diets</item>
+        <item>Shop by Health Condition</item>
+        <item>Puppy Food</item>
+    </string-array>
+
+    <string-array name="sort_options">
+        <item>None</item>
+        <item>Alphabetical</item>
+    </string-array>
+
+</resources>

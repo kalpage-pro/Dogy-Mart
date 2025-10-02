@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">DogyMart</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="role_array">
+        <item>Select your Role</item>
+        <item>Buyer</item>
+        <item>Seller</item>
+    </string-array>
+
+    <string-array name="category_array">
+        <item>5Month</item>
+        <item>1Year</item>
+        <item>2Year</item>
+        <item>4Year</item>
+    </string-array>
+
+    <string-array name="food_list">
+        <item>Barking Heads</item>
+        <item>Canagan</item>
+        <item>Eukanuba</item>
+        <item>Hills</item>
+        <item>Pedigree</item>
+        <item>Pero</item>
+        <item>James Wellbeloved</item>
+        <item>Symply</item>
+        <item>AATU</item>
+        <item>Claude and Clarence</item>
+        <item>Simpsons Premium</item>
+        <item>Acana</item>
+        <item>Orijen</item>
+        <item>Fish4Dogs</item>
+    </string-array>
+
+    <string-array name="food_nutrition">
+        <item><![CDATA[Another best dog food brand that prides itself on creating high quality, premium dog food,
+            Barking Heads uses natural ingredients that are not only healthy and nutritious, but also incredibly tasty.]]></item>
+        <item><![CDATA[Made to the very highest standards, the entire range of Canagan dog food has been put together by a team of professional nutritionists.]]></item>
+        <item><![CDATA[It all starts with premium ingredients’ is the philosophy of Eukanuba, so you can always be sure that what you are buying is a high quality product.]]></item>
+        <item><![CDATA[One of the biggest and best dry dog food brands in the world, Hills are known for using veterinary professionals and industry leaders.]]></item>
+        <item><![CDATA[Perhaps the most renowned name in the UK when it comes to dog food, Pedigree have worked hard to earn themselves a reputation as one of the very best dog food brands around.]]></item>
+        <item><![CDATA[One of the best dog food brands when it comes to gluten free dog food, Pero have been at the forefront of the market for over 25 years.]]></item>
+        <item><![CDATA[One of the best-known and most respected dog food brands around, James Wellbeloved dog food is naturally healthy and is designed to help pets with food allergies.]]></item>
+        <item><![CDATA[With an almost obsessive focus on creating the most nutritious dog food around, Symply dog food uses only 100% natural ingredients.]]></item>
+        <item><![CDATA[Offering a bespoke and unique diet for dogs, AATU dog food is aimed towards pets who could benefit from meals that have a higher meat content.]]></item>
+        <item><![CDATA[Specially designed to be fed on rotation, the Claude and Clarence dog food range features lots of wonderfully delicious flavours that your pet will love.]]></item>
+        <item><![CDATA[A premium dog food, Simpsons is aimed at pets of all ages of life.]]></item>
+        <item><![CDATA[A trusted pet brand for over 25 years, Acana dog food create delicious recipes using fresh, local ingredients that have been sustainably sourced.]]></item>
+        <item><![CDATA[Orijen dog food is a brand that is biologically appropriate, designed to mirror what animals would have naturally eaten in the wild.]]></item>
+        <item><![CDATA[One of the best fish based dog food brands in the UK, Fish4Dogs creates a wide range of wet and dry recipes that are based around fish as the main ingredient.]]></item>
+    </string-array>
+</resources>
